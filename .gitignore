@@ -1,0 +1,6 @@
+# Données d'exécution locales (Kafka, PostgreSQL, mot de passe) — jamais dans Git
+.runtime/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
